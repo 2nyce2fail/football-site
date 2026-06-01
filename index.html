@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFL Roster Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <aside class="sidebar">
+            <div class="brand">
+                <h2>🏈 My NFL Site</h2>
+            </div>
+            <nav class="nav-links">
+                <a href="#">Dashboard</a>
+                <a href="#" class="active">Teams</a>
+                <a href="#">Players</a>
+                <a href="#">Analysis</a>
+                <a href="#">Settings</a>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <header class="app-header">
+                <h1>NFL Teams Roster</h1>
+                <div id="team-selector" class="logo-scroll-container"></div>
+            </header>
+
+            <div id="filter-container" class="filter-tabs" style="display: none;">
+                <button class="filter-btn active" data-filter="All">All Players</button>
+                <button class="filter-btn" data-filter="Offense">Offense</button>
+                <button class="filter-btn" data-filter="Defense">Defense</button>
+                <button class="filter-btn" data-filter="Special Teams">Special Teams</button>
+            </div>
+
+            <div id="roster-container" class="roster-grid"></div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
